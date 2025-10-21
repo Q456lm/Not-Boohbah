@@ -1,26 +1,39 @@
-public class ChangeThisName {
-    // TODO 1: Change the class name to CoffeeOrder
+public class CoffeeOrder {
 
-    // TODO 2: Create instance variables:
-    // - size (String)
-    // - type (String)
-    // - orderID (String, make this one private)
+    //defines variables to be changed later.
+    String size;
+    String type;
+    private String orderID;
+    static int totalOrders;
 
-    // TODO 3: Add a static int variable called totalOrders
+    CoffeeOrder(){//Default Constructor
+        size = "medium";
+        type = "black";
+        totalOrders++;
+    }
 
-    // TODO 4: Create a no-arg constructor
-    // Set size to "medium" and type to "black"
-    // Increment totalOrders
 
-    // TODO 5: Create a constructor that takes a size only
-    // Set type to "black" by default
-    // Increment totalOrders
+    CoffeeOrder(String size){ //Runs if only one String given.
+        this.size = size;//Sets string given to size.
+        type = "black";
+        totalOrders++;
+    }
 
-    // TODO 6: Create a constructor that takes size and type
-    // Increment totalOrders
 
-    // TODO 7: Create a method describeOrder() that returns
-    // something like "Order: medium black"
+    CoffeeOrder(String size, String type){ //Runs if two Strings given
+        //Sets strings given.
+        this.size = size;
+        this.type = type;
+        totalOrders++;
+    }
+
+    public String describeOrder(){
+        return "Order: "+size+" "+type;
+    }
+
 
     // TODO 8: Add a static method getTotalOrders() to return totalOrders
+    public static int getTotalOrders(){
+        return totalOrders;
+    }
 }
