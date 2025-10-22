@@ -1,4 +1,4 @@
-public class ChangeThisName {
+public class CoffeeShop {
     // TODO 1: Change the class name to CoffeeShop
 
     public static void main(String[] args) {
